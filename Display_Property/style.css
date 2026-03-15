@@ -1,0 +1,34 @@
+<<<<<<< HEAD
+
+div{
+height: 100px;
+width: 100px;
+/* border: 2px solid red; */
+margin: 25px;
+padding: 25px;
+display: inline-block;
+}
+
+#box2{
+    display: none;
+    /* visibility: hidden; */
+}
+=======
+
+div{
+height: 100px;
+width: 100px;
+/* border: 2px solid red; */
+margin: 25px;
+padding: 25px;
+display: inline-block;
+}
+
+#box2{
+    display: none;
+    /* visibility: hidden; */
+}
+
+
+ 
+>>>>>>> dd97231 (all css code)

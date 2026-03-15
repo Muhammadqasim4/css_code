@@ -1,0 +1,156 @@
+<<<<<<< HEAD
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+h1{
+    color: brown;
+}
+
+h2{
+    color: chartreuse;
+    background-color: cornsilk;
+
+}
+
+h3{
+    color: rgb(255, 0, 0);  /*rgb color*/
+}
+
+
+h4{
+    color: #0000FF; /*hexadecimal*/
+}
+
+
+h5{
+    color: rgba(0, 0 , 255, 0.7);  /*opacity*/
+   
+}
+
+h6{
+      background-image: url(image.jpg);
+    background-size: cover;
+    width: 50px;
+    height: 50px;
+}
+
+#important{
+    color: aqua;
+}
+
+.heading{
+    color:purple;
+}
+ 
+#text{
+    text-align: left;
+
+}
+a{ 
+    text-decoration: none;
+    }
+ 
+#small{
+     font-weight: 700;
+     font-family: Arial, Helvetica, sans-serif;
+     line-height: 30px;
+     font-size: 16px;
+     text-transform: uppercase;
+
+    }
+
+   
+ div{
+    height: 50px;
+    width: 50px;
+    background-color: aquamarine;
+    border: 2PX solid yellow;
+    text-align: center;
+    border-radius: 8px;
+    padding: 10px ;
+    margin: 50px;
+    
+=======
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+h1{
+    color: brown;
+}
+
+h2{
+    color: chartreuse;
+    background-color: cornsilk;
+
+}
+
+h3{
+    color: rgb(255, 0, 0);  /*rgb color*/
+}
+
+
+h4{
+    color: #0000FF; /*hexadecimal*/
+}
+
+
+h5{
+    color: rgba(0, 0 , 255, 0.7);  /*opacity*/
+   
+}
+
+h6{
+      background-image: url(image.jpg);
+    background-size: cover;
+    width: 50px;
+    height: 50px;
+}
+
+#important{
+    color: aqua;
+}
+
+.heading{
+    color:purple;
+}
+ 
+#text{
+    text-align: left;
+
+}
+a{ 
+    text-decoration: none;
+    }
+ 
+#small{
+     font-weight: 700;
+     font-family: Arial, Helvetica, sans-serif;
+     line-height: 30px;
+     font-size: 16px;
+     text-transform: uppercase;
+
+    }
+
+   
+ div{
+    height: 50px;
+    width: 50px;
+    background-color: aquamarine;
+    border: 2PX solid yellow;
+    text-align: center;
+    border-radius: 8px;
+    padding: 10px ;
+    margin: 50px;
+    
+>>>>>>> dd97231 (all css code)
+ }   
